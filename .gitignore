@@ -1,0 +1,22 @@
+# machine-specific
+android/local.properties
+.gradle/
+.kotlin/
+build/
+app/build/
+core/*/build/
+*.iml
+.idea/
+
+# binaries / secrets — never commit
+*.apk
+*.keystore
+*.jks
+keystore.properties
+
+# python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.db
