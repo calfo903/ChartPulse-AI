@@ -1,0 +1,2 @@
+f8d4440d063ac7dbfaa616d0918712ff61245aa9b92d67f96820dab8ebaa2605  ChartPulseAI-v1.1.0-debug.apk
+84284e217fe5db1be3200c12d9c0307f926a158bb0f1554aadaa64b2dbf72fbd  ChartPulseAI-v1.1.0-release-signed.apk
