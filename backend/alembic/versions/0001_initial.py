@@ -1,0 +1,22 @@
+"""0001 — initial schema baseline.
+
+The baseline is created directly from the SQLAlchemy metadata so the models
+and the baseline can never drift apart. All later revisions are explicit,
+reviewable operations (see 0002).
+"""
+from alembic import op
+
+from app.db.models import Base
+
+revision = "0001_initial"
+down_revision = None
+branch_labels = None
+depends_on = None
+
+
+def upgrade() -> None:
+    Base.metadata.create_all(bind=op.get_bind())
+
+
+def downgrade() -> None:
+    Base.metadata.drop_all(bind=op.get_bind())
